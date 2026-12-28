@@ -1,0 +1,26 @@
+{
+  "name": "L AURORA DRIVE",
+  "short_name": "AURORA DRIVE",
+  "description": "L AURORA DRIVE — オーロラの空を航く飛行船と結晶の、オリジナルスマスロ風ゲーム。ptを100貯めてCZへ、差枚100枚ボーナスを経てAT「AURORA DRIVE」40Gへ。",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#040a1a",
+  "theme_color": "#040a1a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
