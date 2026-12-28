@@ -46,6 +46,7 @@ GitHub Pages 用の静的ビルドです。`index.html` を開けばそのまま
 - BGM: Springin’ Sound Stock（CZ BGM「RPGバトル1」を切り出し・加工）
 - 夕景BGM「夕空の単独飛行」・星空BGM「静寂の星空」: 甘茶の音楽工房（https://amachamusic.chagasi.com/ 、切り出し・加工）
 - 極光の空域BGM「風は導く」: 音楽：魔王魂（https://maou.audio/ 、ループ版を音量調整して収録）
+- オーロラボーナスBGM「Let me hear」・極光ボーナスBGM「STELLAR LETTER」・帰還の空域BGM「飛行機雲」: 提供素材（切り出し・音量調整して収録）
 - 先バレ音: 作者提供素材（sakibare_01、AT中の強い役で25%・連続なし）
 - ボイス: オリジナル（音声合成で生成）
 - 見出しフォント: Ikalab Falcon（SIL Open Font License 1.1、Font: Ikalab / ikalabgames.com）
