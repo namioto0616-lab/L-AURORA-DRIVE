@@ -11,7 +11,7 @@
 // Precache list is read out of index.html at install time (the exact
 // URLs the page will request, ?v=BUILD included), so this file never
 // needs its chunk list edited by hand — only BUILD changes.
-const BUILD = "B20261229-1141";
+const BUILD = "B20261229-1550";
 const CACHE = "aurora-drive-" + BUILD;
 
 async function precacheUrls() {
