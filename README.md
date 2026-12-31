@@ -52,6 +52,7 @@ GitHub Pages 用の静的ビルドです。`index.html` を開けばそのまま
 
 - 効果音・BGM: hitoshi by Senses Circuit、効果音ラボ（soundeffect-lab.info）
 - 虹前兆BGM「Floating Lumière（Loop164 -Light / Floating / Elemental-）」: hitoshi by Senses Circuit（ループ版WAVを音量調整して収録）
+- 極光門BGM「神殿・宇宙・海底BGM（Loop62）」: hitoshi by Senses Circuit（ループ版WAVを音量調整して収録）
 - BGM: Springin’ Sound Stock（CZ BGM「RPGバトル1」を切り出し・加工）
 - 夕景BGM「夕空の単独飛行」・星空BGM「静寂の星空」: 甘茶の音楽工房（https://amachamusic.chagasi.com/ 、切り出し・加工）
 - 極光の空域BGM「風は導く」: 音楽：魔王魂（https://maou.audio/ 、ループ版を音量調整して収録）
